@@ -366,21 +366,15 @@ const ContactUs = () => {
 
         {/* Contact Information */}
         <div className="mt-12 text-center">
-          <div className="grid md:grid-cols-3 gap-8 text-white">
+          <div className="grid md:grid-cols-2 gap-8 text-white">
             <div>
               <h3 className="text-lg font-semibold mb-2">Email</h3>
-              <p className="text-gray-300">support@orcapay.com</p>
-              <p className="text-gray-300">sales@orcapay.com</p>
-            </div>
-            <div>
-              <h3 className="text-lg font-semibold mb-2">Phone</h3>
-              <p className="text-gray-300">+1 (555) 123-4567</p>
-              <p className="text-sm text-gray-400">Mon-Fri 9AM-6PM PST</p>
+              <p className="text-gray-300">support@orcapay.ai</p>
             </div>
             <div>
               <h3 className="text-lg font-semibold mb-2">Office</h3>
-              <p className="text-gray-300">123 Payment Street, Suite 100</p>
-              <p className="text-gray-300">San Francisco, CA 94105</p>
+              <p className="text-gray-300">300 INNOVATIVE WAY, SUITE 2221</p>
+              <p className="text-gray-300">Nashua, NH 03060</p>
             </div>
           </div>
         </div>
