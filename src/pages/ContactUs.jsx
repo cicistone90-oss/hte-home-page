@@ -140,7 +140,7 @@ const ContactUs = () => {
             </h1>
             <div className="w-20 h-0.5 bg-white mx-auto mb-6"></div>
             <p className="text-xl text-gray-300 max-w-4xl mx-auto leading-relaxed font-light">
-              Get in touch with our team. We're here to help you with your payment processing needs.
+              Get in touch with our team. We're here to help you with your payment processing technology needs.
             </p>
           </div>
         </div>

@@ -83,7 +83,7 @@ const PaymentSolutionPage = () => {
             <p className="text-xl text-gray-600 mb-8 leading-relaxed">
               Professional payment solutions to empower your business growth. We provide comprehensive 
               services from merchant matching to application consulting, helping you navigate the 
-              complex world of payment processing.
+              complex world of payment processing technology.
             </p>
 
           </div>
@@ -98,7 +98,7 @@ const PaymentSolutionPage = () => {
               Our Payment Solutions
             </h2>
             <p className="text-gray-600 max-w-3xl mx-auto text-lg">
-              Comprehensive payment processing solutions designed to meet the diverse needs 
+              Comprehensive payment processing technology solutions designed to meet the diverse needs 
               of merchants across different industries and risk categories.
             </p>
           </div>
@@ -192,7 +192,7 @@ const PaymentSolutionPage = () => {
                 </div>
                 <h3 className="text-xl font-heading font-bold text-gray-900 mb-4">Dedicated Support</h3>
                 <p className="text-gray-600 leading-relaxed">
-                  Professional guidance and ongoing support throughout your payment processing journey
+                  Professional guidance and ongoing support throughout your payment processing technology journey
                 </p>
               </div>
             </div>

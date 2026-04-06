@@ -59,7 +59,7 @@ const HeroSlider = () => {
             </h1>
             
             <p className="text-lg md:text-xl lg:text-2xl text-gray-300 mb-8 md:mb-10 leading-relaxed px-2 lg:px-0 font-light">
-              Secure payment processing solutions that reduce chargebacks, increase revenue, and protect your business from fraud with{' '}
+              Secure payment processing technology solutions that reduce chargebacks, increase revenue, and protect your business from fraud with{' '}
               <span className="text-cyan-400 font-semibold">AI-powered technology</span>
             </p>
 
@@ -148,11 +148,11 @@ const HeroSlider = () => {
             
             <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold mb-6 md:mb-8 leading-tight">
               Professional Payment
-              <span className="block text-cyan-300">Processing</span>
+              <span className="block text-cyan-300">Processing Technology</span>
             </h2>
             
             <p className="text-xl md:text-2xl text-blue-100 mb-8 md:mb-10 leading-relaxed font-light">
-              Comprehensive payment acquiring solutions supporting multiple payment methods, providing secure, stable, and efficient payment processing services for your business.
+              Comprehensive payment acquiring solutions supporting multiple payment methods, providing secure, stable, and efficient payment processing technology services for your business.
             </p>
 
             {/* Key Features */}

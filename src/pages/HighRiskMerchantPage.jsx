@@ -247,7 +247,7 @@ const HighRiskMerchantPage = () => {
             Ready to Get Your High-Risk Business Approved?
           </h2>
           <p className="text-xl text-blue-100 mb-8">
-            Let our professional team help you obtain stable and reliable payment processing services
+            Let our professional team help you obtain stable and reliable payment processing technology services
           </p>
           <div className="flex justify-center">
             <Link 

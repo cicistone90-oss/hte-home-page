@@ -13,7 +13,7 @@ const TermsOfService = () => {
           <div className="text-center">
             <h1 className="text-4xl font-bold text-gray-900 mb-6">Terms of Service</h1>
             <p className="text-lg text-gray-600">
-              Last updated: January 6, 2025
+              Last updated: April 6, 2026
             </p>
           </div>
         </div>
@@ -33,7 +33,7 @@ const TermsOfService = () => {
 
             <h2 className="text-2xl font-bold text-gray-900 mb-4">2. Service Description</h2>
             <p className="text-gray-600 mb-6">
-              OrcaPay provides payment processing services, chargeback protection, and related 
+              OrcaPay provides payment processing technology services, chargeback protection, and related 
               financial technology solutions. Our services include:
             </p>
             <ul className="list-disc pl-6 mb-6 text-gray-600">
@@ -121,8 +121,9 @@ const TermsOfService = () => {
 
             <h2 className="text-2xl font-bold text-gray-900 mb-4">11. Governing Law</h2>
             <p className="text-gray-600 mb-6">
-              These terms are governed by the laws of the State of California, United States. 
-              Any disputes will be resolved through binding arbitration in San Francisco, CA.
+              These terms are governed by the laws of the Hong Kong Special Administrative Region. 
+              Any disputes arising out of or relating to these terms shall be subject to the 
+              exclusive jurisdiction of the courts of Hong Kong.
             </p>
 
             <h2 className="text-2xl font-bold text-gray-900 mb-4">12. Changes to Terms</h2>
@@ -139,8 +140,9 @@ const TermsOfService = () => {
             <div className="bg-gray-50 p-6 rounded-lg">
               <p className="text-gray-700 mb-2"><strong>Email:</strong> legal@orcapay.com</p>
               <p className="text-gray-700 mb-2"><strong>Address:</strong> OrcaPay Technologies, Inc.</p>
-              <p className="text-gray-700 mb-2">123 Payment Street, Suite 100</p>
-              <p className="text-gray-700">San Francisco, CA 94105</p>
+              <p className="text-gray-700 mb-2">RM 02, G/F, THE CLOUD</p>
+              <p className="text-gray-700 mb-2">111 TUNG CHAU STREET</p>
+              <p className="text-gray-700">TAI KOK TSUI, HONG KONG</p>
             </div>
           </div>
         </div>

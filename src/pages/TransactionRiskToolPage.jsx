@@ -109,7 +109,7 @@ const TransactionRiskToolPage = () => {
             </p>
 
             <p className="text-gray-600 mb-8">
-              The service is integrated with the Orca payment processing platform, allowing merchants to 
+              The service is integrated with the Orca payment processing technology platform, allowing merchants to 
               set up custom rules and thresholds for automatic transaction handling. This includes the 
               ability to automatically approve low-risk transactions, flag medium-risk transactions for 
               manual review, or decline high-risk transactions before processing.

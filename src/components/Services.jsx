@@ -4,7 +4,7 @@ const Services = () => {
   const services = [
     {
       title: 'Payment Processing',
-      description: 'Secure and fast payment processing with advanced fraud detection and prevention',
+      description: 'Secure and fast payment processing technology with advanced fraud detection and prevention',
       icon: '💳'
     },
     {

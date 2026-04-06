@@ -115,7 +115,7 @@ const Industries = () => {
               Don't See Your Industry?
             </h3>
             <p className="text-lg md:text-xl text-gray-600 mb-6 font-light leading-relaxed">
-              We work with a wide range of high-risk industries. Contact us to discuss your specific business needs and payment processing requirements.
+              We work with a wide range of high-risk industries. Contact us to discuss your specific business needs and payment processing technology requirements.
             </p>
             <a 
               href="/contact" 

@@ -61,7 +61,7 @@ const AboutPage = () => {
                     </div>
                     <h3 className="text-2xl font-bold text-gray-900 mb-4">Merchant Services</h3>
                     <p className="text-gray-700 leading-relaxed font-light">
-                      End-to-end payment processing solutions, strategic acquirer partnerships, and expert 
+                      End-to-end payment processing technology solutions, strategic acquirer partnerships, and expert 
                       consulting services that connect merchants with optimal payment ecosystems.
                     </p>
                   </div>
@@ -82,11 +82,11 @@ const AboutPage = () => {
               </div>
               
               <div className="text-center">
-                <p className="text-xl text-gray-800 leading-relaxed max-w-4xl mx-auto font-light">
+                  <p className="text-xl text-gray-800 leading-relaxed max-w-4xl mx-auto font-light">
                   From emerging startups to enterprise corporations, across all risk categories and global markets, 
                   OrcaPay delivers tailored solutions that ensure compliance, optimize costs, and maximize payment success rates. 
                   Our expertise empowers businesses to expand internationally while maintaining the highest standards of 
-                  security and efficiency in payment processing.
+                  security and efficiency in payment processing technology.
                 </p>
               </div>
             </div>
@@ -125,7 +125,7 @@ const AboutPage = () => {
                       Visionary entrepreneur and technology leader with over a decade of experience in fintech innovation.
                     </p>
                     <p className="indent-8">
-                      Henry founded OrcaPay with the mission to democratize payment processing and make advanced financial 
+                      Henry founded OrcaPay with the mission to democratize payment processing technology and make advanced financial 
                       technology accessible to businesses of all sizes.
                     </p>
                     <p className="indent-8">

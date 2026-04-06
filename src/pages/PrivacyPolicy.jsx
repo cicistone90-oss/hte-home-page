@@ -13,7 +13,7 @@ const PrivacyPolicy = () => {
           <div className="text-center">
             <h1 className="text-4xl font-bold text-gray-900 mb-6">Privacy Policy</h1>
             <p className="text-lg text-gray-600">
-              Last updated: January 6, 2025
+              Last updated: April 6, 2026
             </p>
           </div>
         </div>
@@ -121,8 +121,9 @@ const PrivacyPolicy = () => {
             <div className="bg-gray-50 p-6 rounded-lg">
               <p className="text-gray-700 mb-2"><strong>Email:</strong> privacy@orcapay.com</p>
               <p className="text-gray-700 mb-2"><strong>Address:</strong> OrcaPay Technologies, Inc.</p>
-              <p className="text-gray-700 mb-2">123 Payment Street, Suite 100</p>
-              <p className="text-gray-700">San Francisco, CA 94105</p>
+              <p className="text-gray-700 mb-2">RM 02, G/F, THE CLOUD</p>
+              <p className="text-gray-700 mb-2">111 TUNG CHAU STREET</p>
+              <p className="text-gray-700">TAI KOK TSUI, HONG KONG</p>
             </div>
           </div>
         </div>

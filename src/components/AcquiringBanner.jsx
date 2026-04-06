@@ -32,7 +32,7 @@ const AcquiringBanner = () => {
             </h2>
             
             <p className="text-lg md:text-xl text-blue-100 mb-8 leading-relaxed">
-              Comprehensive payment acquiring solutions supporting multiple payment methods, providing secure, stable, and efficient payment processing services for your business.
+              Comprehensive payment acquiring solutions supporting multiple payment methods, providing secure, stable, and efficient payment processing technology services for your business.
             </p>
 
             {/* Key Features */}

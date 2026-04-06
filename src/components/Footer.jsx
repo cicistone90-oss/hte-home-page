@@ -12,9 +12,12 @@ const Footer = () => {
             <div className="flex items-center space-x-2 mb-4">
               <img src={logo} alt="OrcaPay Logo" className="h-10 w-auto" />
             </div>
-            <p className="text-gray-400 mb-6 max-w-md">
+            <p className="text-gray-400 mb-4 max-w-md">
               Reduce Chargebacks, Increase Revenue. 
-              Secure payment processing solutions for modern businesses.
+              Secure payment processing technology solutions for modern businesses.
+            </p>
+            <p className="text-gray-500 text-sm mb-6 max-w-md leading-relaxed">
+              RM 02, G/F, THE CLOUD, 111 TUNG CHAU STREET, TAI KOK TSUI, HONG KONG
             </p>
             {/* <div className="flex space-x-4">
               <a href="#" className="text-gray-400 hover:text-white transition-colors">

@@ -28,13 +28,13 @@ const HomePage = () => {
     },
     {
       title: 'Payment Gateway',
-      description: 'Unified payment infrastructure with intelligent routing, global reach, and enterprise-grade security for seamless payment processing.',
+      description: 'Unified payment infrastructure with intelligent routing, global reach, and enterprise-grade security for seamless payment processing technology.',
       path: '/products/payment-gateway',
       features: ['100+ payment processors', 'Intelligent smart routing', 'Global payment methods']
     },
     {
       title: 'White Label Solutions',
-      description: 'Customizable payment processing solutions branded for your business.',
+      description: 'Customizable payment processing technology solutions branded for your business.',
       path: '/products/white-label-solutions',
       features: ['Custom branding', 'Full integration', 'Scalable platform']
     }

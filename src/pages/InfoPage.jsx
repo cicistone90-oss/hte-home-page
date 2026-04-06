@@ -14,7 +14,7 @@ const InfoPage = () => {
             <h1 className="text-5xl font-bold mb-6">About Orca</h1>
             <p className="text-xl text-gray-300 max-w-3xl mx-auto">
               Learn more about our mission, values, and the technology that powers 
-              the future of payment processing.
+              the future of payment processing technology.
             </p>
           </div>
         </div>
@@ -27,7 +27,7 @@ const InfoPage = () => {
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-6">Our Mission</h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                At Orca, we believe that payment processing should be simple, secure, and accessible 
+                At Orca, we believe that payment processing technology should be simple, secure, and accessible 
                 to businesses of all sizes. Our mission is to eliminate the complexity and risk 
                 associated with online payments while maximizing revenue for our merchants.
               </p>
@@ -145,7 +145,7 @@ const InfoPage = () => {
             Ready to Get Started?
           </h2>
           <p className="text-xl text-primary-100 mb-8 max-w-2xl mx-auto">
-            Join thousands of businesses that trust Orca for their payment processing needs.
+            Join thousands of businesses that trust Orca for their payment processing technology needs.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button className="btn bg-white text-primary-600 hover:bg-gray-100 px-8 py-4 text-lg">

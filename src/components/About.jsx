@@ -16,7 +16,7 @@ const About = () => {
           <p className="text-lg md:text-xl text-gray-600 leading-relaxed font-light">
             Founded by industry experts with decades of experience in fintech and payments, 
             we understand the challenges businesses face with chargebacks, fraud, and 
-            payment processing complexities.
+            payment processing technology complexities.
           </p>
         </div>
       </div>

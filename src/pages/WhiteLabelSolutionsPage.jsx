@@ -19,7 +19,7 @@ const WhiteLabelSolutionsPage = () => {
               White Label Solutions
             </h1>
             <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-              Orca's White Label Solutions allow you to offer comprehensive payment processing 
+              Orca's White Label Solutions allow you to offer comprehensive payment processing technology 
               services under your own brand. Build your payment business with our proven 
               infrastructure, advanced features, and dedicated support.
             </p>
@@ -36,12 +36,12 @@ const WhiteLabelSolutionsPage = () => {
               <h2 className="text-4xl font-display font-bold mb-6">
                 What is Orca's White Label Service?
               </h2>
-              <p className="text-gray-300 mb-8 leading-relaxed">
-                Orca's White Label Service provides a complete payment processing platform 
-                that you can brand as your own. From merchant onboarding to transaction processing, 
-                risk management, and customer support - everything is customized with your branding 
-                while powered by our robust infrastructure.
-              </p>
+            <p className="text-gray-300 mb-8 leading-relaxed">
+              Orca's White Label Service provides a complete payment processing technology platform 
+              that you can brand as your own. From merchant onboarding to transaction processing, 
+              risk management, and customer support - everything is customized with your branding 
+              while powered by our robust infrastructure.
+            </p>
             </div>
             <div className="space-y-6">
               <div className="flex items-center gap-4 mb-6">
@@ -77,7 +77,7 @@ const WhiteLabelSolutionsPage = () => {
                 <div>
                   <h3 className="text-xl font-heading font-semibold mb-2">Leverage Our Expertise</h3>
                   <p className="text-gray-400 leading-relaxed">
-                    Benefit from our years of experience in payment processing, compliance, 
+                    Benefit from our years of experience in payment processing technology, compliance, 
                     and risk management without building everything from scratch.
                   </p>
                 </div>
@@ -180,7 +180,7 @@ const WhiteLabelSolutionsPage = () => {
                   </li>
                   <li className="flex items-start gap-3">
                     <span className="text-blue-600 font-bold mt-1">•</span>
-                    <span className="text-gray-700">Complete payment processing infrastructure</span>
+                    <span className="text-gray-700">Complete payment processing technology infrastructure</span>
                   </li>
                   <li className="flex items-start gap-3">
                     <span className="text-blue-600 font-bold mt-1">•</span>
@@ -222,7 +222,7 @@ const WhiteLabelSolutionsPage = () => {
             Want a White Label Solution?
           </h2>
           <p className="text-xl text-gray-300 mb-8">
-            Start building your payment processing business with our comprehensive 
+            Start building your payment processing technology business with our comprehensive 
             white label platform. Get everything you need to launch and scale.
           </p>
           <Link 
@@ -249,7 +249,7 @@ const WhiteLabelSolutionsPage = () => {
                 </div>
                 <h3 className="text-xl font-heading font-bold text-gray-900 mb-4">Fast Time to Market</h3>
                 <p className="text-gray-600 leading-relaxed">
-                  Launch your payment processing business quickly with our proven platform and infrastructure
+                  Launch your payment processing technology business quickly with our proven platform and infrastructure
                 </p>
               </div>
             </div>
@@ -288,7 +288,7 @@ const WhiteLabelSolutionsPage = () => {
             Ready to Launch Your Payment Business?
           </h2>
           <p className="text-xl text-blue-100 mb-8">
-            Partner with Orca and build your white label payment processing solution today
+            Partner with Orca and build your white label payment processing technology solution today
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link 

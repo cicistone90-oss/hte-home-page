@@ -9,7 +9,7 @@ const Hero = () => {
     {
       title: "Chargeback",
       subtitle: "Volume Specialists",
-      description: "Secure payment processing solutions that reduce chargebacks, increase revenue, and protect your business from fraud with AI-powered technology",
+      description: "Secure payment processing technology solutions that reduce chargebacks, increase revenue, and protect your business from fraud with AI-powered technology",
       badge: "Chargeback Protection",
       gradient: "from-cyan-400 via-blue-400 to-purple-400",
       bgGradient: "from-gray-900 via-blue-900 to-purple-900",
@@ -18,7 +18,7 @@ const Hero = () => {
     {
       title: "Professional Payment",
       subtitle: "Processing",
-      description: "Comprehensive payment acquiring solutions supporting multiple payment methods, providing secure, stable, and efficient payment processing services for your business",
+      description: "Comprehensive payment acquiring solutions supporting multiple payment methods, providing secure, stable, and efficient payment processing technology services for your business",
       badge: "Payment Acquiring",
       gradient: "from-green-400 via-cyan-400 to-blue-400",
       bgGradient: "from-gray-900 via-green-900 to-blue-900",
@@ -27,7 +27,7 @@ const Hero = () => {
     {
       title: "Professional Payment",
       subtitle: "Processing",
-      description: "Comprehensive payment acquiring solutions supporting multiple payment methods, providing secure, stable, and efficient payment processing services for your business",
+      description: "Comprehensive payment acquiring solutions supporting multiple payment methods, providing secure, stable, and efficient payment processing technology services for your business",
       badge: "Payment Acquiring",
       gradient: "from-blue-400 via-purple-400 to-cyan-400",
       bgGradient: "from-blue-900 via-purple-900 to-indigo-900",
