@@ -1,6 +1,6 @@
-import React from 'react';
-import { Link } from 'react-router-dom';
-import logo from '../logo.png';
+import React from "react";
+import { Link } from "react-router-dom";
+import logo from "../logo.png";
 
 const Footer = () => {
   return (
@@ -13,11 +13,12 @@ const Footer = () => {
               <img src={logo} alt="OrcaPay Logo" className="h-10 w-auto" />
             </div>
             <p className="text-gray-400 mb-4 max-w-md">
-              Reduce Chargebacks, Increase Revenue. 
-              Secure payment processing technology solutions for modern businesses.
+              Reduce Chargebacks, Increase Revenue. Secure payment processing
+              technology solutions for modern businesses.
             </p>
             <p className="text-gray-500 text-sm mb-6 max-w-md leading-relaxed">
-              RM 02, G/F, THE CLOUD, 111 TUNG CHAU STREET, TAI KOK TSUI, HONG KONG
+              RM 02, G/F, THE CLOUD, 111 TUNG CHAU STREET, TAI KOK TSUI, HONG
+              KONG
             </p>
             {/* <div className="flex space-x-4">
               <a href="#" className="text-gray-400 hover:text-white transition-colors">
@@ -32,11 +33,46 @@ const Footer = () => {
           <div>
             <h3 className="text-lg font-semibold mb-4">Products</h3>
             <ul className="space-y-2">
-              <li><Link to="/products/chargeback-alerts" className="text-gray-400 hover:text-white transition-colors">Chargeback Alerts</Link></li>
-              <li><Link to="/products/vamp-monitor" className="text-gray-400 hover:text-white transition-colors">VAMP Monitor</Link></li>
-              <li><Link to="/products/transaction-risk-tool" className="text-gray-400 hover:text-white transition-colors">Transaction Risk Tool API</Link></li>
-              <li><Link to="/products/payment-gateway" className="text-gray-400 hover:text-white transition-colors">Payment Gateway</Link></li>
-              <li><Link to="/products/white-label-solutions" className="text-gray-400 hover:text-white transition-colors">White Label Solutions</Link></li>
+              <li>
+                <Link
+                  to="/products/chargeback-alerts"
+                  className="text-gray-400 hover:text-white transition-colors"
+                >
+                  Chargeback Alerts
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/products/vamp-monitor"
+                  className="text-gray-400 hover:text-white transition-colors"
+                >
+                  VAMP Monitor
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/products/transaction-risk-tool"
+                  className="text-gray-400 hover:text-white transition-colors"
+                >
+                  Transaction Risk Tool API
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/products/payment-gateway"
+                  className="text-gray-400 hover:text-white transition-colors"
+                >
+                  Payment Gateway
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/products/white-label-solutions"
+                  className="text-gray-400 hover:text-white transition-colors"
+                >
+                  White Label Solutions
+                </Link>
+              </li>
             </ul>
           </div>
         </div>
@@ -44,12 +80,27 @@ const Footer = () => {
         <div className="border-t border-gray-800 mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <p className="text-gray-400 text-sm">
-              © 2024 OrcaPay Technologies. All rights reserved.
+              © 2026 OrcaPay Technologies. All rights reserved.
             </p>
             <div className="flex space-x-6 mt-4 md:mt-0">
-              <a href="/privacy" className="text-gray-400 hover:text-white text-sm transition-colors">Privacy Policy</a>
-              <a href="/terms" className="text-gray-400 hover:text-white text-sm transition-colors">Terms of Service</a>
-              <a href="#" className="text-gray-400 hover:text-white text-sm transition-colors">Security</a>
+              <a
+                href="/privacy"
+                className="text-gray-400 hover:text-white text-sm transition-colors"
+              >
+                Privacy Policy
+              </a>
+              <a
+                href="/terms"
+                className="text-gray-400 hover:text-white text-sm transition-colors"
+              >
+                Terms of Service
+              </a>
+              <a
+                href="#"
+                className="text-gray-400 hover:text-white text-sm transition-colors"
+              >
+                Security
+              </a>
             </div>
           </div>
         </div>
